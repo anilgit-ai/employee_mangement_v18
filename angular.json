@@ -78,6 +78,7 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+              
             }
           },
           "defaultConfiguration": "production"
@@ -120,5 +121,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "4b16397f-d3ed-4e57-b6d1-6d9c330792c9"
   }
 }

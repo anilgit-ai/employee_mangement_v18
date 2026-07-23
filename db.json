@@ -1,0 +1,73 @@
+{
+  "roles": [
+    {
+      "id": 1,
+      "name": "Admin"
+    },
+    {
+      "id": 2,
+      "name": "Manager"
+    },
+    {
+      "id": 3,
+      "name": "Employee"
+    }
+  ],
+
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "Admin@123",
+      "roleId": 1,
+      "employeeId": 1
+    },
+    {
+      "id": 2,
+      "username": "manager",
+      "password": "Manager@123",
+      "roleId": 2,
+      "employeeId": 2
+    },
+    {
+      "id": 3,
+      "username": "employee",
+      "password": "Employee@123",
+      "roleId": 3,
+      "employeeId": 3
+    }
+  ],
+
+  "employees": [
+    {
+      "id": 1,
+      "employeeCode": "EMP001",
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john.smith@company.com",
+      "department": "Engineering",
+      "designation": "Technical Lead",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "employeeCode": "EMP002",
+      "firstName": "Sarah",
+      "lastName": "Wilson",
+      "email": "sarah.wilson@company.com",
+      "department": "HR",
+      "designation": "HR Manager",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "employeeCode": "EMP003",
+      "firstName": "David",
+      "lastName": "Brown",
+      "email": "david.brown@company.com",
+      "department": "Finance",
+      "designation": "Accountant",
+      "status": "Inactive"
+    }
+  ]
+}
